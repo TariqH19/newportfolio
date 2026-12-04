@@ -13,7 +13,7 @@ export function SiteHeader() {
           <a href="#certificates">Certificates</a>
 
           <a
-            href="https://image-upload-example2.s3.eu-west-1.amazonaws.com/cv/Tariq_Horan_CV+(1).pdf"
+            href="https://image-upload-example2.s3.eu-west-1.amazonaws.com/cv/TariqHCV.pdf"
             className="site-nav__cv"
             download>
             Download CV
