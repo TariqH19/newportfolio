@@ -10,6 +10,7 @@ export function SiteHeader() {
           <a href="#top">Home</a>
           <a href="#work">Work</a>
           <a href="#about">About</a>
+          <a href="#certificates">Certificates</a>
 
           <a
             href="https://image-upload-example2.s3.eu-west-1.amazonaws.com/cv/Tariq_Horan_CV+(1).pdf"
